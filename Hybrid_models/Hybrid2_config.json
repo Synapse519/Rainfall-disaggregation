@@ -1,0 +1,20 @@
+{
+  "project_root": "../",
+  "obs_15min_csv": "data/obs/obs_15min_2000_2014.csv",
+  "stations": [108],
+  "daily_inputs_glob": "data/gcm/Historical_val_0.csv",
+  "dt_min": 15,
+  "n_runs": 100,
+  "seed_base": 2025,
+
+  "outputs_dir": "outputs/hybrid2",
+  "r_out_root": "r_outputs/hybrid2",
+
+  "calibrate_mof": true,
+  "mof_lib_json": "outputs/hybrid2/params/mof_lib_108.json",
+
+  "calibrate_mrc": true,
+  "mrc_params_json": "outputs/hybrid2/params/mrc_params_108.json",
+
+  "save_hourly": true
+}

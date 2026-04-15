@@ -1,0 +1,33 @@
+{
+  "stations": [108],
+
+  "obs_csv": "data/obs/obs_15min_2000_2024.csv",
+  "daily_csv": "data/gcm/Historical_0.csv",
+
+  "rmod": "r_calc_mc.py",
+
+  "outputs_dir": "outputs/MOF",
+  "r_out_root": "r_outputs/MOF",
+  "log_file": "outputs/MOF/logs/mof_driver.log",
+
+  "dt_min": 15,
+  "wet_threshold_mm": 0.05,
+  "out_prefix": "mof",
+
+  "n_runs": 100,
+  "save_15min": true,
+  "save_validation": false,
+  "seed_base": 2025,
+
+  "fragment": {
+    "grouping": "monthly",
+    "quantile_bins": 5,
+    "min_days_per_bin": 5,
+    "smoothing_epsilon": 0.0
+  },
+
+  "cap": {
+    "intensity_mmph": 120,
+    "waterfill_iters": 3
+  }
+}

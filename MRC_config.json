@@ -1,0 +1,19 @@
+{
+  "station_id": "108",
+  "gcm_name": "Historical",
+  "ssp_code": "0",
+  "gcm_csv": null,
+  "obs_csv": "data/obs/obs_15min_2000_2014.csv",
+  "train_resolution": "15min",
+  "obs_start": 2000,
+  "obs_end": 2014,
+  "n_sim": 2,
+  "base_seed": 20250918,
+  "target": "15min",
+  "out_dir_outputs": "outputs/MRC",
+  "out_dir_r": "r_outputs/MRC",
+  "gcm_dir": "data/gcm",
+  "save_disagg": true,
+  "save_params_json": true,      
+  "out_dir_params": "outputs/MRC/params"
+}            

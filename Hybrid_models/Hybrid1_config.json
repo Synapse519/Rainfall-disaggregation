@@ -1,0 +1,17 @@
+{
+  "project_root": "../",
+  "obs_15min_csv": "data/obs/obs_15min_2000_2014.csv",
+  "stations": [108],
+  "daily_inputs_glob": "data/gcm/Historical_val_0.csv",
+  "dt_min": 15,
+  "n_runs": 100,
+  "seed_base": 2025,
+  "outputs_dir": "outputs/hybrid1",
+  "r_out_root": "r_outputs/hybrid1",
+  "calibrate_mblrp": true,
+  "mblrp_params_yaml": "",
+  "calibrate_mrc": true,
+  "mrc_params_json": "",
+  "cap_intensity_mmph_disagg": null,
+  "save_hourly": false
+}
